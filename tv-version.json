@@ -2,6 +2,18 @@
   "app": "Streamora Samsung TV",
   "releases": [
     {
+      "version": "1.2.6",
+      "notes": [
+        "Every button refined: pill buttons, sidebar, pickers, rows, keyboard keys, login fields and player buttons now share one clean edge system with no grey, pink or mismatched outlines and no edge jump when focus moves.",
+        "One gradient across the whole app: the same deep violet, pink and cyan gradient is now used for Play, every highlighted button and row, picker pills, progress bars and refresh bars. The mix of fuchsia, indigo and bright variants is gone.",
+        "Pickers refined too: Category, Sort, Season and option pickers have properly rounded heads, clean current pills and quiet selected rows, so only the row you are on carries the gradient.",
+        "Focused Play still stands out clearly with a clean white inner ring and a slightly larger size, even though its gradient now matches the rest of the app.",
+        "Season picker cleaned up: it now says Season 1 once only, instead of repeating the word Season in the label and the pill."
+      ],
+      "bundleUrl": "https://raw.githubusercontent.com/Neo3232-Android/streamora-downloads/main/tv-bundle.json",
+      "bundleSha256": "2d2b55f6c7beff6903664e68430cfaacb7eb33b29869082200b689a538b4b9d2"
+    },
+    {
       "version": "1.2.5",
       "notes": [
         "Background quality fixed: the app background is now a native 1920x1080 aurora picture made for the TV screen, instead of a small 1280x720 picture stretched to fill it. It stays dark behind text and panels, and it is still one still picture, so smoothness is unchanged.",
