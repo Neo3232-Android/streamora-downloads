@@ -2,6 +2,20 @@
   "app": "Streamora Samsung TV",
   "releases": [
     {
+      "version": "1.2.5",
+      "notes": [
+        "Background quality fixed: the app background is now a native 1920x1080 aurora picture made for the TV screen, instead of a small 1280x720 picture stretched to fill it. It stays dark behind text and panels, and it is still one still picture, so smoothness is unchanged.",
+        "New Streamora logo inside the app: a cleaner glowing play orb with the violet, magenta and cyan aurora ring, readable from across the room.",
+        "The Samsung launcher icon is also redesigned as a proper square icon. Samsung only takes the launcher icon from the installed package, so that one change needs the v1.2.5 package installed over the app once; the background and in-app logo arrive with this internal update.",
+        "Highlighted rows are no longer red: the wide focused shape now uses deep indigo, violet and teal instead of the solid red-magenta colour.",
+        "Focused Play is now easy to tell apart: it becomes brighter violet, fuchsia and cyan with a white edge and cyan ring, while unfocused Play keeps the deeper gradient.",
+        "Continue Watching removal changed: hold OK on a Continue title to open its menu, then choose Remove from Continue Watching or Cancel. A short OK still opens the title, and the Yellow button no longer removes anything.",
+        "Heart state is clear now: an outline heart means not in Favorites, and a red filled heart means it is in Favorites."
+      ],
+      "bundleUrl": "https://raw.githubusercontent.com/Neo3232-Android/streamora-downloads/main/tv-bundle.json",
+      "bundleSha256": "313c192795cc67cdc7ee9a03eaf6ca8ac69b63374d935bbe0ba0037c0ca04806"
+    },
+    {
       "version": "1.2.4",
       "notes": [
         "Internal update fix: the update file is now saved in the same safe format as your catalog. Before, special characters in the code could be cut off while saving on the TV, so the saved update failed its check and nothing was applied.",
