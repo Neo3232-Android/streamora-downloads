@@ -2,6 +2,16 @@
   "app": "Streamora Samsung TV",
   "releases": [
     {
+      "version": "1.2.12",
+      "notes": [
+        "Internal updater fixed: checking for updates right after a new version is published no longer wrongly says the app is up to date. The update list was being served from a 5-minute cache; the app now double-checks a second, fresher source before saying there is no update.",
+        "If the update download itself looks like the old version because of that same cache, the app now retries the download through the second source automatically instead of failing.",
+        "Includes the v1.2.11 fixes: the left side panel opens, closes and moves instantly again, and highlighted posters keep clean rounded edges with no square artwork growing outside the shape."
+      ],
+      "bundleUrl": "https://raw.githubusercontent.com/Neo3232-Android/streamora-downloads/main/tv-bundle.json",
+      "bundleSha256": "f0b9b51e9d022be5da5782d80538149a1b2da4faf8698335dcb71f9367c94bc7"
+    },
+    {
       "version": "1.2.11",
       "notes": [
         "Left side panel speed fixed: it now opens, closes and moves between Home, Movies, Series, Live, Search, Favorites and Settings instantly. The slow width movement and the extra logo, icon and label movements from the last update are removed.",
