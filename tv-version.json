@@ -2,6 +2,18 @@
   "app": "Streamora Samsung TV",
   "releases": [
     {
+      "version": "1.2.8",
+      "notes": [
+        "Season picker fixed: it now fits the word and the number only, instead of the wide mostly-empty pill from before. Season 1 is a small pill beside the poster under Play, it grows by itself for Season 10 and up, and the open season list matches that narrow width.",
+        "Left side panel redesigned so it no longer looks generic: it is now a floating rounded Aurora Rail with the aurora gradient edge, the Streamora name beside the logo when it expands, and grouped sections with Settings pinned at the bottom.",
+        "Every sidebar icon now sits in its own tile, and the page you are on carries the one app gradient in its tile with a small dot, so where you are is clear even when the panel is collapsed to icons only.",
+        "Same remote behaviour as before: Left opens the panel, Up and Down walk it, Right returns to exactly where you were. The redesign is solid colours only, so smoothness is unchanged.",
+        "App icon in square form: the same Streamora orb you know, now filling a proper square tile edge to edge instead of floating in dark corners, so it sits right in the Samsung launcher. Samsung only takes the launcher icon from the installed package, so that one change needs the v1.2.8 package installed over the app once; everything else arrives with this internal update."
+      ],
+      "bundleUrl": "https://raw.githubusercontent.com/Neo3232-Android/streamora-downloads/main/tv-bundle.json",
+      "bundleSha256": "572f9699fbfed3245634192291575c2922a50ce296ee9fcd5eb1cbaa0832efd1"
+    },
+    {
       "version": "1.2.7",
       "notes": [
         "Picker values cleaned up: Category All and Sort Recently added are no longer small bright gradient pills. The label is quiet and the chosen value is clean white text, so the pickers finally match the rest of the app.",
