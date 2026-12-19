@@ -2,6 +2,17 @@
   "app": "Streamora Samsung TV",
   "releases": [
     {
+      "version": "1.2.11",
+      "notes": [
+        "Left side panel speed fixed: it now opens, closes and moves between Home, Movies, Series, Live, Search, Favorites and Settings instantly. The slow width movement and the extra logo, icon and label movements from the last update are removed.",
+        "Poster highlight fixed: poster artwork no longer grows when highlighted, so it cannot turn into square corners outside the rounded poster shape on the TV.",
+        "The highlighted poster still stands out with its clean white border and title colour, and moving across posters stays paint-only for fast scrolling with no extra animation work.",
+        "The other short animations stay where they do not slow the side panel or poster scrolling: screens, Featured switching, pickers, dialogs, player controls and seek badges."
+      ],
+      "bundleUrl": "https://raw.githubusercontent.com/Neo3232-Android/streamora-downloads/main/tv-bundle.json",
+      "bundleSha256": "dae8382755b553b9b3d31fc3f6b1c0a1aac902ad03eba45e2f136a147cd8d30a"
+    },
+    {
       "version": "1.2.10",
       "notes": [
         "The white dot beside the selected item in the left side panel is removed. The current page is still clear from its gradient icon tile, and the highlighted row still carries the one app gradient.",
