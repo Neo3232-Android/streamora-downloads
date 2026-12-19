@@ -2,6 +2,19 @@
   "app": "Streamora Samsung TV",
   "releases": [
     {
+      "version": "1.2.10",
+      "notes": [
+        "The white dot beside the selected item in the left side panel is removed. The current page is still clear from its gradient icon tile, and the highlighted row still carries the one app gradient.",
+        "Cool animations added across the app: screens fade and rise in, Featured artwork settles with a gentle zoom when you switch it, pickers and menus open with a short slide, dialogs and messages rise in, and the heart pops when you add or remove a favorite.",
+        "Focus feels alive without moving the shapes: the icon inside a highlighted button grows slightly, poster artwork zooms gently inside its rounded frame, episode play circles and channel logos respond, and picker arrows turn when a list opens.",
+        "Player controls now fade and slide away smoothly instead of vanishing, seek badges pop in from their side, catalog refresh bars glide, and the active refresh stage pulses gently.",
+        "Smoothness protected: animations are short and use only fade and movement of small elements. Poster grids and lists are not animated while scrolling, recycled rows still appear instantly, and no blur, animated shadows or layout movement were added, so scrolling should stay fast with no freezes.",
+        "App icon is now the wide Samsung tile shape like the other TV apps: the same Streamora orb with the Streamora name beside it on the aurora background, in Samsung 512x423 wide format. Samsung only takes the launcher icon from the installed package, so install the v1.2.10 package over the app once to see the wide icon; the dot removal and animations arrive with this internal update."
+      ],
+      "bundleUrl": "https://raw.githubusercontent.com/Neo3232-Android/streamora-downloads/main/tv-bundle.json",
+      "bundleSha256": "bc9793388060f6c5d9939762c6d5ebb0679c1f4e591ccd72df88a537889a01a6"
+    },
+    {
       "version": "1.2.9",
       "notes": [
         "Side panel redesigned properly: it now sits safely inside the TV screen edges instead of hugging the border where icons and Settings looked cut off in your photo.",
