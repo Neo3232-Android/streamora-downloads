@@ -2,6 +2,18 @@
   "app": "Streamora Samsung TV",
   "releases": [
     {
+      "version": "1.2.3",
+      "notes": [
+        "Deep lag fix, root causes found in the paint path: the background was a tall portrait picture stretched over the whole TV with a dark overlay repainted under everything on every remote move. It is now a small wide picture with the darkening baked in, and panels are solid instead of see-through, so the TV GPU blends far less per move.",
+        "Focus now paints instantly instead of animating a repaint of scaled posters and wide gradient rows for 70ms on every arrow press. Wide focused rows use a solid deep colour; the deeper gradient stays on buttons.",
+        "Moving between Featured and the Home rows, down the Live channels, and down the episode list no longer rebuilds the whole screen and re-decodes its posters. The existing rows are reused and only the new row is created.",
+        "Background work no longer fights your remote: poster preloading, missing-art lookups and detail warming now wait until you stop moving, and fewer old screens are kept in memory, so the TV has more room for the screen you are on.",
+        "Player progress updates and progress saving also run less often, so playback UI costs less while you watch."
+      ],
+      "bundleUrl": "https://raw.githubusercontent.com/Neo3232-Android/streamora-downloads/main/tv-bundle.json",
+      "bundleSha256": "8d4d591f205598bea8234f85cf01e20487cc56650d08817fbefc4f753d9c6677"
+    },
+    {
       "version": "1.2.2",
       "notes": [
         "Much faster and smoother everywhere: returning to Home, Movies, Series, Live, Search, Favorites or Settings now reuses the already-built screen and its decoded posters instead of rebuilding everything.",
