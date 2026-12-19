@@ -2,6 +2,16 @@
   "app": "Streamora Samsung TV",
   "releases": [
     {
+      "version": "1.2.4",
+      "notes": [
+        "Internal update fix: the update file is now saved in the same safe format as your catalog. Before, special characters in the code could be cut off while saving on the TV, so the saved update failed its check and nothing was applied.",
+        "Saving an update now also waits for the TV to finish writing, re-checks, and retries once automatically instead of failing on the first mismatch.",
+        "This update also includes the v1.2.3 deep lag fixes below, since that update never applied."
+      ],
+      "bundleUrl": "https://raw.githubusercontent.com/Neo3232-Android/streamora-downloads/main/tv-bundle.json",
+      "bundleSha256": "81af3eff1a17df3ba26e42f989e209e67a30ad7b66727e7979b07b8a1618c97e"
+    },
+    {
       "version": "1.2.3",
       "notes": [
         "Deep lag fix, root causes found in the paint path: the background was a tall portrait picture stretched over the whole TV with a dark overlay repainted under everything on every remote move. It is now a small wide picture with the darkening baked in, and panels are solid instead of see-through, so the TV GPU blends far less per move.",
