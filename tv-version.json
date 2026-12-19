@@ -2,6 +2,18 @@
   "app": "Streamora Samsung TV",
   "releases": [
     {
+      "version": "1.2.7",
+      "notes": [
+        "Picker values cleaned up: Category All and Sort Recently added are no longer small bright gradient pills. The label is quiet and the chosen value is clean white text, so the pickers finally match the rest of the app.",
+        "The gradient now appears on a picker only when the whole picker head is highlighted, using the same one deep violet, pink and cyan gradient as every other highlighted button and row.",
+        "Every remaining different gradient in the app was removed: background overlay, sidebar, Featured panel, dialogs, episode rows, missing-poster art and refresh panels are clean solid colours, so there is truly one gradient across the whole app.",
+        "Selected shapes have clean edges: highlighted buttons, rows, pickers, keys and posters no longer scale up when selected, because scaling on the TV made their rounded gradient edges rough and jagged. Selection is now the clean gradient with a white inner ring only.",
+        "Title counts verified: the count at the top of Movies and Series is the number of grouped titles you can actually browse, not the raw number of copies on the server. A title with several quality copies counts once, and it now also counts in a category when any of its copies belongs to that category."
+      ],
+      "bundleUrl": "https://raw.githubusercontent.com/Neo3232-Android/streamora-downloads/main/tv-bundle.json",
+      "bundleSha256": "8b24ce1c8efdbab535c751c80cff808c839605b662d6da7d2580df6deb9ea819"
+    },
+    {
       "version": "1.2.6",
       "notes": [
         "Every button refined: pill buttons, sidebar, pickers, rows, keyboard keys, login fields and player buttons now share one clean edge system with no grey, pink or mismatched outlines and no edge jump when focus moves.",
