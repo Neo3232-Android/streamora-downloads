@@ -1,0 +1,169 @@
+{
+  "app": "Streamora Samsung TV",
+  "releases": [
+    {
+      "version": "1.2.2",
+      "notes": [
+        "Much faster and smoother everywhere: returning to Home, Movies, Series, Live, Search, Favorites or Settings now reuses the already-built screen and its decoded posters instead of rebuilding everything.",
+        "Movies and Series open instantly: their Recently Added lists are prepared while the app starts, and every category and sort you visit is remembered instead of re-sorting the whole catalog.",
+        "Search typing is lighter, poster scrolling preloads deeper, resting on a poster warms its detail page, and the player progress bar no longer repaints every tick.",
+        "Internal update now really works: Settings, Check for updates, Update now downloads the new version, checks it, saves it on the TV and restarts into it. Your login, catalog, favorites and progress stay exactly as they are. If an update ever fails its check, the app keeps the current version.",
+        "The app also quietly checks for an update after opening and tells you in a small message; it never interrupts playback or browsing."
+      ],
+      "bundleUrl": "https://raw.githubusercontent.com/Neo3232-Android/streamora-downloads/main/tv-bundle.json",
+      "bundleSha256": "a4425e959fc24dfab5805215c27ffc157e77bf43cd06d1d797078f2c6183338c"
+    },
+    {
+      "version": "1.2.1",
+      "notes": [
+        "Catalog saving: the TV-file save could fail silently and only show the IndexedDB QuotaExceededError. Every save step is now named, the meta file is verified and retried, part read-backs retry after the TV flushes, and a catalog too big for the 5 MB IndexedDB quota no longer wastes time trying there. If saving ever fails again, the message names the exact step and how many parts verified."
+      ]
+    },
+    {
+      "version": "1.2.0",
+      "notes": [
+        "Catalog saving deep fix: the catalog now saves as fresh generation files in the TV private storage (never appended onto an old file), in small verified pieces, with Arabic titles encoded safely. The old save could fail with read-back mismatch and QuotaExceededError; after one refresh on this version it should stay saved across close, reopen and updates.",
+        "Login keyboard navigation fixed: arrows now move exactly where you expect — Right from a field goes to the keyboard, Left from the first key returns to the fields, wide keys like http:// move along their own row, and typing no longer rebuilds the whole screen on every key.",
+        "New: Login from mobile. Press the new button on the login screen, scan the QR code with your phone, type your server login on the phone and press Send to TV. It arrives encrypted — only your TV can read it — then press Add profile.",
+        "The mobile code works once and expires in 10 minutes. If it expires, press New code."
+      ]
+    },
+    {
+      "version": "1.1.8",
+      "notes": [
+        "Catalog saving root fix: the TV file save used the wrong delete path and write mode, and the old IndexedDB backup pile filled the 5 MB quota (the QuotaExceededError in your photo). Now the catalog saves in verified parts in the TV private storage, the stale IndexedDB catalog is purged to free quota, and Settings only says saved on TV when the save really verified.",
+        "Poster scrolling freeze fixed: moving Down or Up past the two visible rows now recycles one row instead of rebuilding the whole screen and all 14 posters. The next rows preload one poster at a time in the background.",
+        "Catalog refresh now has its own stylish page with big percentage and Live, Movies, Series stage cards. It never overlaps Home. Hide keeps browsing with a small pill, and automatic background refresh never interrupts you.",
+        "Automatic catalog refresh period in Settings: Every 12 hours, Daily (default), Every 2 days, or Off. It is checked only when you open the app and runs in the background with a small pill — never while you are using the app, never interrupting playback. Manual refresh always opens its own page."
+      ]
+    },
+    {
+      "version": "1.1.7",
+      "notes": [
+        "Catalog saving fixed once and for all: the catalog and your login now save in the TV's own private app storage (the storage Samsung guarantees survives closing the app, restarting the TV and updating), with a second verified backup copy. The app was missing Samsung's storage permissions, so the TV kept throwing the saved catalog away.",
+        "After one refresh on this version, closing and reopening the app will not download the catalog again. Refresh stays manual only.",
+        "If saving ever fails, the message now names the exact reason instead of guessing.",
+        "Season picker highlight fixed: it now lights up with the deep gradient when focused, like every other picker.",
+        "Posters load faster: smaller card posters, the next row preloads while you browse, and missing-art lookups no longer compete with visible posters."
+      ]
+    },
+    {
+      "version": "1.1.6",
+      "notes": [
+        "Series page redesigned: the season picker is now small, beside the poster under Play, instead of a full-width bar.",
+        "Episodes are redesigned cards (4 visible) in a panel that fills the screen to the bottom edge - no more empty gap under the episodes.",
+        "Episode file names like The.Show.S02E22 now show as a clean Episode 22."
+      ]
+    },
+    {
+      "version": "1.1.5",
+      "notes": [
+        "Catalog empty after update fixed: the catalog is now saved in a compact form that fits the TV storage, verified after saving, and kept in two slots so a failed save never loses the previous catalog. No refresh needed after updating.",
+        "Poster edges no longer turn square while navigating: poster images themselves are rounded now, so corners stay smooth during the focus animation on Tizen 4."
+      ]
+    },
+    {
+      "version": "1.1.4",
+      "notes": [
+        "Player aspect ratios: Fit, Fill, Zoom, Auto, 16:9, 4:3, 21:9 and 1:1. Your pick is remembered.",
+        "Buffering now spins inside the Play/Pause button, same size, with no separate centre spinner.",
+        "Gradient buttons use deeper violet, pink and cyan colours.",
+        "Catalog updating is faster: categories and titles download together per section, progress repaints less, parsing and saving are quicker.",
+        "Recently Added verified for Movies and Series, including servers that stamp added_at or last_modified.",
+        "Featured switching is smooth and keeps posters below in place.",
+        "Posters no longer redraw on every remote move.",
+        "Add or remove titles from Continue Watching."
+      ]
+    },
+    {
+      "version": "1.1.3",
+      "notes": [
+        "Catalog no longer downloads again on every open or app update: it is saved in pieces on the TV and only refreshes when you press Refresh catalog.",
+        "Player progress bar can now be highlighted: press Down to it, Left/Right scrub 30 seconds, OK jumps there.",
+        "Subtitles are off by default now; turn Arabic or English on from the player Subtitles button or Settings.",
+        "More modern look: glass player panel, cleaner sidebar, cards and pickers."
+      ]
+    },
+    {
+      "version": "1.1.2",
+      "notes": [
+        "Movies and Series now fill the whole screen width — 7 posters across, no empty gap on the right.",
+        "Sort picker beside Category: Recently added is the default, plus Top rated, A-Z and Newest year. Your pick is remembered.",
+        "Home Movies and Series rows are Recently added too.",
+        "Live channels and Settings now use the full width."
+      ]
+    },
+    {
+      "version": "1.1.1",
+      "notes": [
+        "Fixed frozen empty Home after login: catalog loading now shows a clear card with Refresh, and Home fills in automatically when the catalog arrives.",
+        "Remote can never get stranded with nothing focused on an empty screen.",
+        "Big catalog downloads retry safely if the TV browser fails to parse them the first way.",
+        "Faster catalog preparation for very large servers."
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "notes": [
+        "Lean core rebuild: one screen at a time, deterministic remote navigation, windowed lists — built for Tizen 4 smoothness.",
+        "Posters load directly for the visible window; missing art fills in automatically.",
+        "Home, Movies, Series, Live, Search, Favorites, Settings, detail with stacked episodes, AVPlay player with Arabic subtitles.",
+        "Catalog refresh Live, Movies, Series with percentages and minimal icons; missed patch notes combined."
+      ]
+    },
+    {
+      "version": "1.0.5",
+      "notes": [
+        "Real IMDb ratings from Cinemeta exact-title match; provider ratings are no longer labelled IMDb.",
+        "Missing posters and actor photos now fill in automatically; icons are proper drawn icons everywhere.",
+        "Deep smoothness fix for Tizen 4: catalog math precomputed, posters load 5 at a time, hidden screens freed.",
+        "Navigation fixed: picker owns the remote while open, Back returns to where you came from, Live selection is instant."
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "notes": [
+        "Sidebar navigation fixed: Up/Down moves through the menu, Right returns to content.",
+        "New focus look: gradient fill and soft glow instead of the white outline.",
+        "Much smoother: screens stay built, Featured and refresh update in place, catalog loads in chunks.",
+        "Faster search typing, detail page, player controls and remote movement on Tizen 4."
+      ]
+    },
+    {
+      "version": "1.0.3",
+      "notes": [
+        "Much smoother on older Samsung TVs: only the screen you open is built, posters load as you scroll.",
+        "Movies, Series, Live and episodes load in small chunks instead of hundreds at once.",
+        "Faster remote movement, search typing and catalog sorting on Tizen 4.",
+        "Login keyboard fix from v1.0.2 included: typing works and the app never shrinks."
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "notes": [
+        "Login fixed: typing now works with a built-in premium keyboard beside the fields.",
+        "The app no longer shrinks to half size when a keyboard opens on Tizen 4 TVs.",
+        "Quick keys for http://, https://, .com and :8080, plus Shift and Symbols for passwords.",
+        "Next moves Server, Username, Password, Backup in order; Back returns to the fields."
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "notes": [
+        "Fixed Samsung TV install error 118 (-19) on Tizen 4 TVs like the UA58NU7105.",
+        "Manifest now uses the standard Samsung TV format and asks for Tizen 3.0 or newer.",
+        "Added the AVPlay permission so the native Samsung player can start properly.",
+        "Layout spacing fixed for older TV web engines."
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "notes": [
+        "First Samsung TV release: Aurora Rail design on Nebula Silk.",
+        "Home, Movies, Series, Live, Search, Favorites and Settings.",
+        "Fast AVPlay player with resume, side seek badges and Arabic subtitles.",
+        "Catalog refresh Live, Movies, Series with percentages and icons."
+      ]
+    }
+  ]
+}
