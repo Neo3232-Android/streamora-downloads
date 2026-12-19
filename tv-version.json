@@ -2,6 +2,17 @@
   "app": "Streamora Samsung TV",
   "releases": [
     {
+      "version": "1.2.9",
+      "notes": [
+        "Side panel redesigned properly: it now sits safely inside the TV screen edges instead of hugging the border where icons and Settings looked cut off in your photo.",
+        "Collapsed, every icon is centred in its tile with clear space around it. The current page still carries the one app gradient so you can see where you are at a glance.",
+        "Opening and closing the panel is smoother: it eases open with the labels fading in, and the posters behind it never jump or move.",
+        "Settings stays pinned at the bottom with safe space under it, and the same remote behaviour applies: Left opens, Up and Down walk, Right returns to exactly where you were."
+      ],
+      "bundleUrl": "https://raw.githubusercontent.com/Neo3232-Android/streamora-downloads/main/tv-bundle.json",
+      "bundleSha256": "3bdedd6bbc31e406fa21935f620bcffad1ec86111f20bee91658fd4bfe050084"
+    },
+    {
       "version": "1.2.8",
       "notes": [
         "Season picker fixed: it now fits the word and the number only, instead of the wide mostly-empty pill from before. Season 1 is a small pill beside the poster under Play, it grows by itself for Season 10 and up, and the open season list matches that narrow width.",
