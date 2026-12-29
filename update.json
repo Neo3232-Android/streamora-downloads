@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.372",
+   "tag": "v1.2.372",
+   "title": "Streamora v1.2.372",
+   "notes": "Rating ambiguity fix: ambiguous same-title/same-year is not a 30-day miss; director/cast/genre/poster disambiguation, zero-rating poison dropped, poisoned misses invalidated.",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.372/Streamora.apk",
+   "apkSize": 12655122,
+   "apkDigest": "sha256:4b2c01d79e9880a91a8a5c06245aefea4422b5076102c9ffeae3799e381524a0",
+   "publishedAt": "2026-12-29T19:19:38Z"
+  },
+  {
    "version": "1.2.371",
    "tag": "v1.2.371",
    "title": "Streamora v1.2.371",
