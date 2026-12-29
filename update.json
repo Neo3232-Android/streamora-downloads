@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.373",
+   "tag": "v1.2.373",
+   "title": "Streamora v1.2.373",
+   "notes": "- Ratings for ambiguous titles retry immediately after update; exact poster, runtime and plot now help identify Ritual, Ray and Delirium correctly\n- Automatic update check on every launch and return to the app\n- Update download bar moves smoothly with live speed and time left; downloads retry more patiently and resume safely",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.373/Streamora.apk",
+   "apkSize": 12655122,
+   "apkDigest": "sha256:862598d62609302c3690a84bd90f04d606440cb8fa9e30695a7bb27208822c7d",
+   "publishedAt": "2026-12-29T21:13:55Z"
+  },
+  {
    "version": "1.2.372",
    "tag": "v1.2.372",
    "title": "Streamora v1.2.372",
