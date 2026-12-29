@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.370",
+   "tag": "v1.2.370",
+   "title": "Streamora v1.2.370",
+   "notes": "Accent Cards new default: calm premium panels follow your accent, Art Colour and Classic remain options, zero Colour Engine work on default path for smoothness.",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.370/Streamora.apk",
+   "apkSize": 12655122,
+   "apkDigest": "sha256:1bc8ca025851d13ba5c604f3ca59a852535e9969b5f2045c92ba3f161ddc5d27",
+   "publishedAt": "2026-12-29T18:20:02Z"
+  },
+  {
    "version": "1.2.369",
    "tag": "v1.2.369",
    "title": "Streamora v1.2.369",
