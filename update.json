@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.369",
+   "tag": "v1.2.369",
+   "title": "Streamora v1.2.369",
+   "notes": "Smoothness batches 1-3: no colour registration/geometry churn, colour work gated behind scroll settle, single per-card delivery. Animation v2 untouched.",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.369/Streamora.apk",
+   "apkSize": 12655122,
+   "apkDigest": "sha256:67009baeb9350fdf3b4a7b9c7fe64f2ee4dfc6e895bb1e73ca3df59596c05600",
+   "publishedAt": "2026-12-29T17:50:21Z"
+  },
+  {
    "version": "1.2.368",
    "tag": "v1.2.368",
    "title": "Streamora v1.2.368",
