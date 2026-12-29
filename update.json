@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.377",
+   "tag": "v1.2.377",
+   "title": "Streamora v1.2.377",
+   "notes": "IMDb priority: TMDB backup only while IMDb fails to show, background IMDb retry replaces it",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.377/Streamora.apk",
+   "apkSize": 12671506,
+   "apkDigest": "sha256:ef55bba07fd9fa29a39fdc07eaf6ba7be688cec715602589d78075841ecf4be0",
+   "publishedAt": "2026-12-29T23:53:03Z"
+  },
+  {
    "version": "1.2.376",
    "tag": "v1.2.376",
    "title": "Streamora v1.2.376",
@@ -89,16 +99,6 @@
    "apkSize": 12655122,
    "apkDigest": "sha256:b23dd28e36d70c7238da632f071a32c7451061ffb6b87a6cb1e0a5bc8ed8ac40",
    "publishedAt": "2026-12-29T17:07:22Z"
-  },
-  {
-   "version": "1.2.367",
-   "tag": "v1.2.367",
-   "title": "Streamora v1.2.367",
-   "notes": "Updater reliability: static update manifest first (no GitHub API quota), API fallback, accurate error messages instead of offline, persisted rate-limit horizon.",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.367/Streamora.apk",
-   "apkSize": 12638742,
-   "apkDigest": "sha256:eaa0741d9418b6e85a5d40c1d1ec45bb11e02373cc871129f922c8744edbe90e",
-   "publishedAt": "2026-12-29T15:55:10Z"
   }
  ]
 }
