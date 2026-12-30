@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.391",
+   "tag": "v1.2.391",
+   "title": "Streamora v1.2.391",
+   "notes": "Featured glow B vivid exact preview strength; See All Nebula background, one card per title identity, compound genre short form no cutoff",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.391/Streamora.apk",
+   "apkSize": 12688177,
+   "apkDigest": "sha256:61eca84bc9f44dd97a104e5d02bd8c7ae4453eca1274e990ab0e9908fe7ab3ee",
+   "publishedAt": "2026-12-30T21:06:44Z"
+  },
+  {
    "version": "1.2.390",
    "tag": "v1.2.390",
    "title": "Streamora v1.2.390",
@@ -89,16 +99,6 @@
    "apkSize": 12671793,
    "apkDigest": "sha256:4ddf6cc4969f4737357098b0bde8f6dfbb52ec1b77701798763d284e1ce8b3cf",
    "publishedAt": "2026-12-30T14:19:17Z"
-  },
-  {
-   "version": "1.2.380",
-   "tag": "v1.2.380",
-   "title": "Streamora v1.2.380",
-   "notes": "Performance Engine: fault-isolated background lanes, circuit breakers, watchdog, backpressure, diagnostics",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.380/Streamora.apk",
-   "apkSize": 12671506,
-   "apkDigest": "sha256:bff2d7e415b588b569e336a4c23f00b57bc0017de95560bf0ce5514380755ae5",
-   "publishedAt": "2026-12-30T13:27:20Z"
   }
  ]
 }
