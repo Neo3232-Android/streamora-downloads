@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.392",
+   "tag": "v1.2.392",
+   "title": "Streamora v1.2.392",
+   "notes": "See All seam/dedupe/genre fix, faster sequential refresh, instant Home rows",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.392/Streamora.apk",
+   "apkSize": 12688177,
+   "apkDigest": "sha256:811a3f61b5f95743dd783f5c7919536a02ab69c28a65909934ee39b2f42c1ead",
+   "publishedAt": "2026-12-30T22:29:32Z"
+  },
+  {
    "version": "1.2.391",
    "tag": "v1.2.391",
    "title": "Streamora v1.2.391",
@@ -89,16 +99,6 @@
    "apkSize": 12688177,
    "apkDigest": "sha256:0d627a405bb884501b448f8977b0dd2ca10db1c44951e13269e5ffb61c3b9054",
    "publishedAt": "2026-12-30T14:52:34Z"
-  },
-  {
-   "version": "1.2.381",
-   "tag": "v1.2.381",
-   "title": "Streamora v1.2.381",
-   "notes": "Performance audit completed: real jank diagnostics by screen and scrolling, ambient effects and recording now use the performance lanes safely (recording alarms never delayed), browse cache verifies itself and self-heals if corrupt, clear fallback tiers (stale paint, TMDB backup, Accent cards), bounded background pools. No design or animation change.",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.381/Streamora.apk",
-   "apkSize": 12671793,
-   "apkDigest": "sha256:4ddf6cc4969f4737357098b0bde8f6dfbb52ec1b77701798763d284e1ce8b3cf",
-   "publishedAt": "2026-12-30T14:19:17Z"
   }
  ]
 }
