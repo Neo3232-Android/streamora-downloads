@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.383",
+   "tag": "v1.2.383",
+   "title": "Streamora v1.2.383",
+   "notes": "Sequential catalog refresh Live then Movies then Series, each own percent, smooth honest weighted overall, verified 100, prepared instant return. Plus startup/Home jank fix. Candidate, GT 6 verdict owed.",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.383/Streamora.apk",
+   "apkSize": 12688177,
+   "apkDigest": "sha256:2d1fee537e4b880740ece4cdffcf84967e7651a60671442d1f7978e35ca41028",
+   "publishedAt": "2026-12-30T15:34:21Z"
+  },
+  {
    "version": "1.2.382",
    "tag": "v1.2.382",
    "title": "Streamora v1.2.382",
@@ -89,16 +99,6 @@
    "apkSize": 12655122,
    "apkDigest": "sha256:c8ca399b95ceb618917cad21ea4300fd8abb2331ca63f8f520a88bbb16955bdc",
    "publishedAt": "2026-12-29T22:20:20Z"
-  },
-  {
-   "version": "1.2.373",
-   "tag": "v1.2.373",
-   "title": "Streamora v1.2.373",
-   "notes": "- Ratings for ambiguous titles retry immediately after update; exact poster, runtime and plot now help identify Ritual, Ray and Delirium correctly\n- Automatic update check on every launch and return to the app\n- Update download bar moves smoothly with live speed and time left; downloads retry more patiently and resume safely",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.373/Streamora.apk",
-   "apkSize": 12655122,
-   "apkDigest": "sha256:862598d62609302c3690a84bd90f04d606440cb8fa9e30695a7bb27208822c7d",
-   "publishedAt": "2026-12-29T21:13:55Z"
   }
  ]
 }
