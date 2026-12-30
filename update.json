@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.386",
+   "tag": "v1.2.386",
+   "title": "Streamora v1.2.386",
+   "notes": "Snapshot crash guard + titleKey fast path + frame phase diagnostics",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.386/Streamora.apk",
+   "apkSize": 12688177,
+   "apkDigest": "sha256:6bebe180c71a9b803c5adc2a41379ecb28631b4379ee94b4166abe0116956825",
+   "publishedAt": "2026-12-30T18:34:51Z"
+  },
+  {
    "version": "1.2.385",
    "tag": "v1.2.385",
    "title": "Streamora v1.2.385",
@@ -89,16 +99,6 @@
    "apkSize": 12671506,
    "apkDigest": "sha256:ef55bba07fd9fa29a39fdc07eaf6ba7be688cec715602589d78075841ecf4be0",
    "publishedAt": "2026-12-29T23:53:03Z"
-  },
-  {
-   "version": "1.2.376",
-   "tag": "v1.2.376",
-   "title": "Streamora v1.2.376",
-   "notes": "Crash fix: snapshot apply conflict during bulk cache load no longer crashes the app",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.376/Streamora.apk",
-   "apkSize": 12655126,
-   "apkDigest": "sha256:ae06f091cebd42a625f78f3222b7741d1be3e64bcfb9e45ef279523675be4566",
-   "publishedAt": "2026-12-29T23:31:14Z"
   }
  ]
 }
