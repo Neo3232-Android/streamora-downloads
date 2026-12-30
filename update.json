@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.390",
+   "tag": "v1.2.390",
+   "title": "Streamora v1.2.390",
+   "notes": "Overall refresh percent follows catalog item share; prepared lists gate retries until verified, no preparing banner; landscape art fills poster cards with smart crop, no bars",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.390/Streamora.apk",
+   "apkSize": 12688177,
+   "apkDigest": "sha256:ddab917f3813012f066c71eb879c76b42bc3d0f795502c72244c7b1b8bbb1056",
+   "publishedAt": "2026-12-30T20:41:43Z"
+  },
+  {
    "version": "1.2.389",
    "tag": "v1.2.389",
    "title": "Streamora v1.2.389",
@@ -89,16 +99,6 @@
    "apkSize": 12671506,
    "apkDigest": "sha256:bff2d7e415b588b569e336a4c23f00b57bc0017de95560bf0ce5514380755ae5",
    "publishedAt": "2026-12-30T13:27:20Z"
-  },
-  {
-   "version": "1.2.379",
-   "tag": "v1.2.379",
-   "title": "Streamora v1.2.379",
-   "notes": "Instant catalog refresh: prepared Movies/Series index before leaving refresh, stale-while-revalidate paint, parallel provider fetch",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.379/Streamora.apk",
-   "apkSize": 12671506,
-   "apkDigest": "sha256:b3a5ad1ff812bd8743e704fd51df12a514bb099496b64e946877d82b8227cc50",
-   "publishedAt": "2026-12-30T13:03:46Z"
   }
  ]
 }
