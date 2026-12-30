@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.384",
+   "tag": "v1.2.384",
+   "title": "Streamora v1.2.384",
+   "notes": "Accurate refresh percentages from downloaded wire bytes; Home Phase A hot-loop fix",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.384/Streamora.apk",
+   "apkSize": 12688177,
+   "apkDigest": "sha256:03133ff6fbb75fde7140c67a5ab3facbd55e316c67ecb11e36f2a6f28dcee2f0",
+   "publishedAt": "2026-12-30T16:56:21Z"
+  },
+  {
    "version": "1.2.383",
    "tag": "v1.2.383",
    "title": "Streamora v1.2.383",
@@ -89,16 +99,6 @@
    "apkSize": 12671506,
    "apkDigest": "sha256:cb4ca8d7c4c1ad960b9b9a5dcbc4a329e7dadc439d6753097a8f8be7e3101fb0",
    "publishedAt": "2026-12-29T22:56:10Z"
-  },
-  {
-   "version": "1.2.374",
-   "tag": "v1.2.374",
-   "title": "Streamora v1.2.374",
-   "notes": "Rating pills: provider-detail disambiguation, forced visible retry, poison cache purge",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.374/Streamora.apk",
-   "apkSize": 12655122,
-   "apkDigest": "sha256:c8ca399b95ceb618917cad21ea4300fd8abb2331ca63f8f520a88bbb16955bdc",
-   "publishedAt": "2026-12-29T22:20:20Z"
   }
  ]
 }
