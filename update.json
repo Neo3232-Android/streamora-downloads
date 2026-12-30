@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.378",
+   "tag": "v1.2.378",
+   "title": "Streamora v1.2.378",
+   "notes": "- Audit combined batch: behaviour tests for ratings, updater and identity\n- Compose stability reports enabled report-only\n- Crash-risk sweep in touched domains\n- Screenshot goldens reviewed and re-recorded in exact dark theme",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.378/Streamora.apk",
+   "apkSize": 12671506,
+   "apkDigest": "sha256:06eae22239690c0840d26e6b10f4520e63ccfe99439a8fbb7ef7a40becb10a66",
+   "publishedAt": "2026-12-30T00:29:42Z"
+  },
+  {
    "version": "1.2.377",
    "tag": "v1.2.377",
    "title": "Streamora v1.2.377",
@@ -89,16 +99,6 @@
    "apkSize": 12655122,
    "apkDigest": "sha256:67009baeb9350fdf3b4a7b9c7fe64f2ee4dfc6e895bb1e73ca3df59596c05600",
    "publishedAt": "2026-12-29T17:50:21Z"
-  },
-  {
-   "version": "1.2.368",
-   "tag": "v1.2.368",
-   "title": "Streamora v1.2.368",
-   "notes": "Colour Engine OKLCH rebuild: Delta E law on rendered panels (touching >=0.13, visible >=0.10), curated palette-v2 fallback instead of charcoal, unknown/grey cards never block a chunk, no scroll-frame colour work. Candidate - GT 6 verdict owed.",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.368/Streamora.apk",
-   "apkSize": 12655122,
-   "apkDigest": "sha256:b23dd28e36d70c7238da632f071a32c7451061ffb6b87a6cb1e0a5bc8ed8ac40",
-   "publishedAt": "2026-12-29T17:07:22Z"
   }
  ]
 }
