@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.394",
+   "tag": "v1.2.394",
+   "title": "Streamora v1.2.394",
+   "notes": "Because liked rows exclude seed title copies, Highly Rated distinct newest 7.5+ not Top Rated repeats",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.394/Streamora.apk",
+   "apkSize": 12688177,
+   "apkDigest": "sha256:5a1e9f4b0a3acc74b2009291de07dcedd685a9c9c057dc585f156c84abeb34f2",
+   "publishedAt": "2026-12-30T23:35:52Z"
+  },
+  {
    "version": "1.2.393",
    "tag": "v1.2.393",
    "title": "Streamora v1.2.393",
@@ -89,16 +99,6 @@
    "apkSize": 12688177,
    "apkDigest": "sha256:03133ff6fbb75fde7140c67a5ab3facbd55e316c67ecb11e36f2a6f28dcee2f0",
    "publishedAt": "2026-12-30T16:56:21Z"
-  },
-  {
-   "version": "1.2.383",
-   "tag": "v1.2.383",
-   "title": "Streamora v1.2.383",
-   "notes": "Sequential catalog refresh Live then Movies then Series, each own percent, smooth honest weighted overall, verified 100, prepared instant return. Plus startup/Home jank fix. Candidate, GT 6 verdict owed.",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.383/Streamora.apk",
-   "apkSize": 12688177,
-   "apkDigest": "sha256:2d1fee537e4b880740ece4cdffcf84967e7651a60671442d1f7978e35ca41028",
-   "publishedAt": "2026-12-30T15:34:21Z"
   }
  ]
 }
