@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.381",
+   "tag": "v1.2.381",
+   "title": "Streamora v1.2.381",
+   "notes": "Performance audit completed: real jank diagnostics by screen and scrolling, ambient effects and recording now use the performance lanes safely (recording alarms never delayed), browse cache verifies itself and self-heals if corrupt, clear fallback tiers (stale paint, TMDB backup, Accent cards), bounded background pools. No design or animation change.",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.381/Streamora.apk",
+   "apkSize": 12671793,
+   "apkDigest": "sha256:4ddf6cc4969f4737357098b0bde8f6dfbb52ec1b77701798763d284e1ce8b3cf",
+   "publishedAt": "2026-12-30T14:19:17Z"
+  },
+  {
    "version": "1.2.380",
    "tag": "v1.2.380",
    "title": "Streamora v1.2.380",
@@ -89,16 +99,6 @@
    "apkSize": 12655122,
    "apkDigest": "sha256:4b2c01d79e9880a91a8a5c06245aefea4422b5076102c9ffeae3799e381524a0",
    "publishedAt": "2026-12-29T19:19:38Z"
-  },
-  {
-   "version": "1.2.371",
-   "tag": "v1.2.371",
-   "title": "Streamora v1.2.371",
-   "notes": "Movies and Series tab cards no longer show genre text; title, year and ratings unchanged, other surfaces unchanged.",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.371/Streamora.apk",
-   "apkSize": 12655122,
-   "apkDigest": "sha256:a4057550d56fc569185df88a886f0fa7bf55657073da94a8558d6468957a8485",
-   "publishedAt": "2026-12-29T18:44:46Z"
   }
  ]
 }
