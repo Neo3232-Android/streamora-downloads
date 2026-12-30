@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.389",
+   "tag": "v1.2.389",
+   "title": "Streamora v1.2.389",
+   "notes": "Fast sequential catalog refresh (Live, Movies, Series one by one; Movies enrich overlaps Series download, prepared lists overlap, progress throttled) and exact approved Featured shader glow restored with cheaper frame cost.",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.389/Streamora.apk",
+   "apkSize": 12688177,
+   "apkDigest": "sha256:8b3f55a2e7ccf0a5bb310bb839f40a23f7db6cbc20bb80763679cc072ce76fc4",
+   "publishedAt": "2026-12-30T20:04:59Z"
+  },
+  {
    "version": "1.2.387",
    "tag": "v1.2.387",
    "title": "Streamora v1.2.387",
@@ -89,16 +99,6 @@
    "apkSize": 12671506,
    "apkDigest": "sha256:b3a5ad1ff812bd8743e704fd51df12a514bb099496b64e946877d82b8227cc50",
    "publishedAt": "2026-12-30T13:03:46Z"
-  },
-  {
-   "version": "1.2.378",
-   "tag": "v1.2.378",
-   "title": "Streamora v1.2.378",
-   "notes": "- Audit combined batch: behaviour tests for ratings, updater and identity\n- Compose stability reports enabled report-only\n- Crash-risk sweep in touched domains\n- Screenshot goldens reviewed and re-recorded in exact dark theme",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.378/Streamora.apk",
-   "apkSize": 12671506,
-   "apkDigest": "sha256:06eae22239690c0840d26e6b10f4520e63ccfe99439a8fbb7ef7a40becb10a66",
-   "publishedAt": "2026-12-30T00:29:42Z"
   }
  ]
 }
