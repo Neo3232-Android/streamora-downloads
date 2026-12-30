@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.380",
+   "tag": "v1.2.380",
+   "title": "Streamora v1.2.380",
+   "notes": "Performance Engine: fault-isolated background lanes, circuit breakers, watchdog, backpressure, diagnostics",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.380/Streamora.apk",
+   "apkSize": 12671506,
+   "apkDigest": "sha256:bff2d7e415b588b569e336a4c23f00b57bc0017de95560bf0ce5514380755ae5",
+   "publishedAt": "2026-12-30T13:27:20Z"
+  },
+  {
    "version": "1.2.379",
    "tag": "v1.2.379",
    "title": "Streamora v1.2.379",
@@ -89,16 +99,6 @@
    "apkSize": 12655122,
    "apkDigest": "sha256:a4057550d56fc569185df88a886f0fa7bf55657073da94a8558d6468957a8485",
    "publishedAt": "2026-12-29T18:44:46Z"
-  },
-  {
-   "version": "1.2.370",
-   "tag": "v1.2.370",
-   "title": "Streamora v1.2.370",
-   "notes": "Accent Cards new default: calm premium panels follow your accent, Art Colour and Classic remain options, zero Colour Engine work on default path for smoothness.",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.370/Streamora.apk",
-   "apkSize": 12655122,
-   "apkDigest": "sha256:1bc8ca025851d13ba5c604f3ca59a852535e9969b5f2045c92ba3f161ddc5d27",
-   "publishedAt": "2026-12-29T18:20:02Z"
   }
  ]
 }
