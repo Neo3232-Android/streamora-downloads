@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.379",
+   "tag": "v1.2.379",
+   "title": "Streamora v1.2.379",
+   "notes": "Instant catalog refresh: prepared Movies/Series index before leaving refresh, stale-while-revalidate paint, parallel provider fetch",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.379/Streamora.apk",
+   "apkSize": 12671506,
+   "apkDigest": "sha256:b3a5ad1ff812bd8743e704fd51df12a514bb099496b64e946877d82b8227cc50",
+   "publishedAt": "2026-12-30T13:03:46Z"
+  },
+  {
    "version": "1.2.378",
    "tag": "v1.2.378",
    "title": "Streamora v1.2.378",
@@ -89,16 +99,6 @@
    "apkSize": 12655122,
    "apkDigest": "sha256:1bc8ca025851d13ba5c604f3ca59a852535e9969b5f2045c92ba3f161ddc5d27",
    "publishedAt": "2026-12-29T18:20:02Z"
-  },
-  {
-   "version": "1.2.369",
-   "tag": "v1.2.369",
-   "title": "Streamora v1.2.369",
-   "notes": "Smoothness batches 1-3: no colour registration/geometry churn, colour work gated behind scroll settle, single per-card delivery. Animation v2 untouched.",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.369/Streamora.apk",
-   "apkSize": 12655122,
-   "apkDigest": "sha256:67009baeb9350fdf3b4a7b9c7fe64f2ee4dfc6e895bb1e73ca3df59596c05600",
-   "publishedAt": "2026-12-29T17:50:21Z"
   }
  ]
 }
