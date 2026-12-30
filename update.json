@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.393",
+   "tag": "v1.2.393",
+   "title": "Streamora v1.2.393",
+   "notes": "See All scroll gate + no duplicate backdrop, Rings dedupe, genre above rating pill, faster Home/art prefetch",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.393/Streamora.apk",
+   "apkSize": 12688177,
+   "apkDigest": "sha256:b06ff9ab56029b8c5085bd0ebe4e778cddf8aa514eac9ae8bde9cfe9268a6957",
+   "publishedAt": "2026-12-30T23:05:44Z"
+  },
+  {
    "version": "1.2.392",
    "tag": "v1.2.392",
    "title": "Streamora v1.2.392",
@@ -89,16 +99,6 @@
    "apkSize": 12688177,
    "apkDigest": "sha256:2d1fee537e4b880740ece4cdffcf84967e7651a60671442d1f7978e35ca41028",
    "publishedAt": "2026-12-30T15:34:21Z"
-  },
-  {
-   "version": "1.2.382",
-   "tag": "v1.2.382",
-   "title": "Streamora v1.2.382",
-   "notes": "Honest weighted catalog refresh progress verified at 100, home/art prefetch jank trim, provider-detail failure cache",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.382/Streamora.apk",
-   "apkSize": 12688177,
-   "apkDigest": "sha256:0d627a405bb884501b448f8977b0dd2ca10db1c44951e13269e5ffb61c3b9054",
-   "publishedAt": "2026-12-30T14:52:34Z"
   }
  ]
 }
