@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.382",
+   "tag": "v1.2.382",
+   "title": "Streamora v1.2.382",
+   "notes": "Honest weighted catalog refresh progress verified at 100, home/art prefetch jank trim, provider-detail failure cache",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.382/Streamora.apk",
+   "apkSize": 12688177,
+   "apkDigest": "sha256:0d627a405bb884501b448f8977b0dd2ca10db1c44951e13269e5ffb61c3b9054",
+   "publishedAt": "2026-12-30T14:52:34Z"
+  },
+  {
    "version": "1.2.381",
    "tag": "v1.2.381",
    "title": "Streamora v1.2.381",
@@ -89,16 +99,6 @@
    "apkSize": 12655122,
    "apkDigest": "sha256:862598d62609302c3690a84bd90f04d606440cb8fa9e30695a7bb27208822c7d",
    "publishedAt": "2026-12-29T21:13:55Z"
-  },
-  {
-   "version": "1.2.372",
-   "tag": "v1.2.372",
-   "title": "Streamora v1.2.372",
-   "notes": "Rating ambiguity fix: ambiguous same-title/same-year is not a 30-day miss; director/cast/genre/poster disambiguation, zero-rating poison dropped, poisoned misses invalidated.",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.372/Streamora.apk",
-   "apkSize": 12655122,
-   "apkDigest": "sha256:4b2c01d79e9880a91a8a5c06245aefea4422b5076102c9ffeae3799e381524a0",
-   "publishedAt": "2026-12-29T19:19:38Z"
   }
  ]
 }
