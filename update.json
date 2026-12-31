@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.395",
+   "tag": "v1.2.395",
+   "title": "Streamora v1.2.395",
+   "notes": "Opaque See All Nebula, seed exclusion, dedupe fix",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.395/Streamora.apk",
+   "apkSize": 12704561,
+   "apkDigest": "sha256:5f539d11329e00e974e27ad9a92c4d3f128432bb47be2d7c81ab41d4e9a4a630",
+   "publishedAt": "2026-12-31T00:34:37Z"
+  },
+  {
    "version": "1.2.394",
    "tag": "v1.2.394",
    "title": "Streamora v1.2.394",
@@ -89,16 +99,6 @@
    "apkSize": 12688177,
    "apkDigest": "sha256:66e7fb5fc303a61e71bf071426173c006ead35d51e719cad9f69cc99ed6408a9",
    "publishedAt": "2026-12-30T18:01:22Z"
-  },
-  {
-   "version": "1.2.384",
-   "tag": "v1.2.384",
-   "title": "Streamora v1.2.384",
-   "notes": "Accurate refresh percentages from downloaded wire bytes; Home Phase A hot-loop fix",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.384/Streamora.apk",
-   "apkSize": 12688177,
-   "apkDigest": "sha256:03133ff6fbb75fde7140c67a5ab3facbd55e316c67ecb11e36f2a6f28dcee2f0",
-   "publishedAt": "2026-12-30T16:56:21Z"
   }
  ]
 }
