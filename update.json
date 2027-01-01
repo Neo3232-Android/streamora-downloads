@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.398",
+   "tag": "v1.2.398",
+   "title": "Streamora v1.2.398",
+   "notes": "Phase 3 Performance Engine: one-door background lanes (sync/catalog/trailer/metadata), screen budgets (player near-zero, See All strict, Settings idle), jank learning multipliers, admitted/deferred/cancelled/bypassed diagnostics. Candidate - GT 6 verdict needed.",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.398/Streamora.apk",
+   "apkSize": 12704561,
+   "apkDigest": "sha256:5f5992f44d87279d682f2a1a5472c2823d06d8d5157541766e7f444d0cc26856",
+   "publishedAt": "2027-01-01T16:17:31Z"
+  },
+  {
    "version": "1.2.397",
    "tag": "v1.2.397",
    "title": "Streamora v1.2.397",
@@ -89,16 +99,6 @@
    "apkSize": 12688177,
    "apkDigest": "sha256:8b3f55a2e7ccf0a5bb310bb839f40a23f7db6cbc20bb80763679cc072ce76fc4",
    "publishedAt": "2026-12-30T20:04:59Z"
-  },
-  {
-   "version": "1.2.387",
-   "tag": "v1.2.387",
-   "title": "Streamora v1.2.387",
-   "notes": "Faster sequential catalog refresh: next-section categories prefetch in background while current section downloads and Movies enriches, rows and percentages stay sequential and honest. Larger gzip/parser buffers, fewer progress callbacks, canonical enrich precomputes title/year once. Featured Strong Art Bleed glow baked once per colour/size into a cached soft bitmap instead of re-running the AGSL shader for three pages every frame; same design and Animation v2. Candidate, GT 6 verdict owed.",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.387/Streamora.apk",
-   "apkSize": 12688177,
-   "apkDigest": "sha256:6ddd81b8bab225ee49aa905e92f26cb0ccd661097dd5bbc5ada7bcb5013b98e5",
-   "publishedAt": "2026-12-30T19:09:21Z"
   }
  ]
 }
