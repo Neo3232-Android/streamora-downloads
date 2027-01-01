@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.401",
+   "tag": "v1.2.401",
+   "title": "Streamora v1.2.401",
+   "notes": "- Player recovery after seeking back to the start no longer jumps to the old resume spot\n- Update downloads validate resume ranges, so a bad server answer cannot splice a corrupt file\n- A failed update check (offline) no longer hides a known update\n- Update manifest entries must carry a real checksum and size\n- Same-title same-year different films no longer share ratings\n- TMDB backup ratings refresh after 30 days like IMDb",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.401/Streamora.apk",
+   "apkSize": 12704561,
+   "apkDigest": "sha256:b04d4e6b4ef0cadb918d52dcf34340f198996716d0978facb1de574493dadb7a",
+   "publishedAt": "2027-01-01T18:09:50Z"
+  },
+  {
    "version": "1.2.400",
    "tag": "v1.2.400",
    "title": "Streamora v1.2.400",
@@ -89,16 +99,6 @@
    "apkSize": 12688177,
    "apkDigest": "sha256:811a3f61b5f95743dd783f5c7919536a02ab69c28a65909934ee39b2f42c1ead",
    "publishedAt": "2026-12-30T22:29:32Z"
-  },
-  {
-   "version": "1.2.391",
-   "tag": "v1.2.391",
-   "title": "Streamora v1.2.391",
-   "notes": "Featured glow B vivid exact preview strength; See All Nebula background, one card per title identity, compound genre short form no cutoff",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.391/Streamora.apk",
-   "apkSize": 12688177,
-   "apkDigest": "sha256:61eca84bc9f44dd97a104e5d02bd8c7ae4453eca1274e990ab0e9908fe7ab3ee",
-   "publishedAt": "2026-12-30T21:06:44Z"
   }
  ]
 }
