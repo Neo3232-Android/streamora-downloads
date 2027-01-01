@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.400",
+   "tag": "v1.2.400",
+   "title": "Streamora v1.2.400",
+   "notes": "Phase5 Downloads+Sync atomic: finalize preserves previous complete, removal awaits writer, all file variants cleaned, no DownloadManager credential fallback, sync apply rollback and vault-switch safety, poisoned record salvage",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.400/Streamora.apk",
+   "apkSize": 12704561,
+   "apkDigest": "sha256:01852b6e7cdac5cd42a47dc8c006853b8438b9a1fe765a2408791314f2b78327",
+   "publishedAt": "2027-01-01T17:36:42Z"
+  },
+  {
    "version": "1.2.399",
    "tag": "v1.2.399",
    "title": "Streamora v1.2.399",
@@ -89,16 +99,6 @@
    "apkSize": 12688177,
    "apkDigest": "sha256:61eca84bc9f44dd97a104e5d02bd8c7ae4453eca1274e990ab0e9908fe7ab3ee",
    "publishedAt": "2026-12-30T21:06:44Z"
-  },
-  {
-   "version": "1.2.390",
-   "tag": "v1.2.390",
-   "title": "Streamora v1.2.390",
-   "notes": "Overall refresh percent follows catalog item share; prepared lists gate retries until verified, no preparing banner; landscape art fills poster cards with smart crop, no bars",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.390/Streamora.apk",
-   "apkSize": 12688177,
-   "apkDigest": "sha256:ddab917f3813012f066c71eb879c76b42bc3d0f795502c72244c7b1b8bbb1056",
-   "publishedAt": "2026-12-30T20:41:43Z"
   }
  ]
 }
