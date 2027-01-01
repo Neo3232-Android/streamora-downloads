@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.402",
+   "tag": "v1.2.402",
+   "title": "Streamora v1.2.402",
+   "notes": "Phase 7: Arabic strings completed for multi-view/guide/reminder/cast/episode screens, episode download button 48dp touch target, first-ever catalog load shows honest indeterminate progress instead of an invented percent. Normal refresh unchanged.",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.402/Streamora.apk",
+   "apkSize": 12720945,
+   "apkDigest": "sha256:830f1e0fe471680159f1b9bf96065ff2199ec7ac12b8457f92639d4a0a64c9c2",
+   "publishedAt": "2027-01-01T18:51:41Z"
+  },
+  {
    "version": "1.2.401",
    "tag": "v1.2.401",
    "title": "Streamora v1.2.401",
@@ -89,16 +99,6 @@
    "apkSize": 12688177,
    "apkDigest": "sha256:b06ff9ab56029b8c5085bd0ebe4e778cddf8aa514eac9ae8bde9cfe9268a6957",
    "publishedAt": "2026-12-30T23:05:44Z"
-  },
-  {
-   "version": "1.2.392",
-   "tag": "v1.2.392",
-   "title": "Streamora v1.2.392",
-   "notes": "See All seam/dedupe/genre fix, faster sequential refresh, instant Home rows",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.392/Streamora.apk",
-   "apkSize": 12688177,
-   "apkDigest": "sha256:811a3f61b5f95743dd783f5c7919536a02ab69c28a65909934ee39b2f42c1ead",
-   "publishedAt": "2026-12-30T22:29:32Z"
   }
  ]
 }
