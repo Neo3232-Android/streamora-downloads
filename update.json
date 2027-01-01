@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.403",
+   "tag": "v1.2.403",
+   "title": "Streamora v1.2.403",
+   "notes": "Cloudflare edge: update manifest mirror second source with GitHub API fallback, allowlisted public metadata cache with direct fallback, health and rate protection. Watch Together relay and encrypted sync vault already live. No provider credentials or stream URLs to Cloudflare.",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.403/Streamora.apk",
+   "apkSize": 12720945,
+   "apkDigest": "sha256:3d78d5b5b7aa409ab35572d382b67e0b13ed1d22110b412565f5b81e901b8f9c",
+   "publishedAt": "2027-01-01T22:00:14Z"
+  },
+  {
    "version": "1.2.402",
    "tag": "v1.2.402",
    "title": "Streamora v1.2.402",
@@ -89,16 +99,6 @@
    "apkSize": 12688177,
    "apkDigest": "sha256:5a1e9f4b0a3acc74b2009291de07dcedd685a9c9c057dc585f156c84abeb34f2",
    "publishedAt": "2026-12-30T23:35:52Z"
-  },
-  {
-   "version": "1.2.393",
-   "tag": "v1.2.393",
-   "title": "Streamora v1.2.393",
-   "notes": "See All scroll gate + no duplicate backdrop, Rings dedupe, genre above rating pill, faster Home/art prefetch",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.393/Streamora.apk",
-   "apkSize": 12688177,
-   "apkDigest": "sha256:b06ff9ab56029b8c5085bd0ebe4e778cddf8aa514eac9ae8bde9cfe9268a6957",
-   "publishedAt": "2026-12-30T23:05:44Z"
   }
  ]
 }
