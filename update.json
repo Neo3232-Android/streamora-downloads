@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.399",
+   "tag": "v1.2.399",
+   "title": "Streamora v1.2.399",
+   "notes": "Watch Together: verified host invite, election convergence, buffering resume together, no seek loop, switch retry",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.399/Streamora.apk",
+   "apkSize": 12704561,
+   "apkDigest": "sha256:0e2efcd765b4a160aede98f5c5457e7fdaf00ed237acb93dd065ed125d8525e1",
+   "publishedAt": "2027-01-01T17:03:22Z"
+  },
+  {
    "version": "1.2.398",
    "tag": "v1.2.398",
    "title": "Streamora v1.2.398",
@@ -89,16 +99,6 @@
    "apkSize": 12688177,
    "apkDigest": "sha256:ddab917f3813012f066c71eb879c76b42bc3d0f795502c72244c7b1b8bbb1056",
    "publishedAt": "2026-12-30T20:41:43Z"
-  },
-  {
-   "version": "1.2.389",
-   "tag": "v1.2.389",
-   "title": "Streamora v1.2.389",
-   "notes": "Fast sequential catalog refresh (Live, Movies, Series one by one; Movies enrich overlaps Series download, prepared lists overlap, progress throttled) and exact approved Featured shader glow restored with cheaper frame cost.",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.389/Streamora.apk",
-   "apkSize": 12688177,
-   "apkDigest": "sha256:8b3f55a2e7ccf0a5bb310bb839f40a23f7db6cbc20bb80763679cc072ce76fc4",
-   "publishedAt": "2026-12-30T20:04:59Z"
   }
  ]
 }
