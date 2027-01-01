@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.396",
+   "tag": "v1.2.396",
+   "title": "Streamora v1.2.396",
+   "notes": "Audit batch 1: See All dedupe keeps remakes, seed exclusion persisted/person/franchise, Featured pauses behind See All, title-key suffix-only",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.396/Streamora.apk",
+   "apkSize": 12704561,
+   "apkDigest": "sha256:892c4de46753fd2dbc36202488ae7e72b8fa32133b8797e90c2dc0cf405433ca",
+   "publishedAt": "2027-01-01T15:24:01Z"
+  },
+  {
    "version": "1.2.395",
    "tag": "v1.2.395",
    "title": "Streamora v1.2.395",
@@ -89,16 +99,6 @@
    "apkSize": 12688177,
    "apkDigest": "sha256:6bebe180c71a9b803c5adc2a41379ecb28631b4379ee94b4166abe0116956825",
    "publishedAt": "2026-12-30T18:34:51Z"
-  },
-  {
-   "version": "1.2.385",
-   "tag": "v1.2.385",
-   "title": "Streamora v1.2.385",
-   "notes": "Live refresh percentages that climb gradually, faster Home, Performance Engine now holds background work during Home/refresh and jank. Candidate - GT 6 verdict decides.",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.385/Streamora.apk",
-   "apkSize": 12688177,
-   "apkDigest": "sha256:66e7fb5fc303a61e71bf071426173c006ead35d51e719cad9f69cc99ed6408a9",
-   "publishedAt": "2026-12-30T18:01:22Z"
   }
  ]
 }
