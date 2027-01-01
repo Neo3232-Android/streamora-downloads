@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.404",
+   "tag": "v1.2.404",
+   "title": "Streamora v1.2.404",
+   "notes": "Performance Engine one-door: leases, persistent learning, bypass heartbeat, signal wakeup, checkpoint drain, routed downloads/watch/catalog/Home discovery. Wiring Proof Gate hardened + in CI.",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.404/Streamora.apk",
+   "apkSize": 12720945,
+   "apkDigest": "sha256:8d67daef3e9caa6c67b36f85010c75f4adefc80cfc22a4c7f403ebe42ca4f21d",
+   "publishedAt": "2027-01-01T23:36:15Z"
+  },
+  {
    "version": "1.2.403",
    "tag": "v1.2.403",
    "title": "Streamora v1.2.403",
@@ -89,16 +99,6 @@
    "apkSize": 12704561,
    "apkDigest": "sha256:5f539d11329e00e974e27ad9a92c4d3f128432bb47be2d7c81ab41d4e9a4a630",
    "publishedAt": "2026-12-31T00:34:37Z"
-  },
-  {
-   "version": "1.2.394",
-   "tag": "v1.2.394",
-   "title": "Streamora v1.2.394",
-   "notes": "Because liked rows exclude seed title copies, Highly Rated distinct newest 7.5+ not Top Rated repeats",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.394/Streamora.apk",
-   "apkSize": 12688177,
-   "apkDigest": "sha256:5a1e9f4b0a3acc74b2009291de07dcedd685a9c9c057dc585f156c84abeb34f2",
-   "publishedAt": "2026-12-30T23:35:52Z"
   }
  ]
 }
