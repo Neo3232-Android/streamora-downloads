@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.410",
+   "tag": "v1.2.410",
+   "title": "Streamora v1.2.410",
+   "notes": "Trace v1.2.409: Home stays composed across section switches (hidden alpha layer, Featured inactive, glow clock paused), card panel brush cached, trace/diagnostics timestamps device-local with zone name and offset. Candidate, GT 6 trace is proof.",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.410/Streamora.apk",
+   "apkSize": 12737329,
+   "apkDigest": "sha256:9d53aa63126f1b41812c1ce5afd31810444cb2fc9d4ee39eb380b1b9d88c9146",
+   "publishedAt": "2027-01-02T15:10:01Z"
+  },
+  {
    "version": "1.2.409",
    "tag": "v1.2.409",
    "title": "Streamora v1.2.409",
@@ -89,16 +99,6 @@
    "apkSize": 12704561,
    "apkDigest": "sha256:b04d4e6b4ef0cadb918d52dcf34340f198996716d0978facb1de574493dadb7a",
    "publishedAt": "2027-01-01T18:09:50Z"
-  },
-  {
-   "version": "1.2.400",
-   "tag": "v1.2.400",
-   "title": "Streamora v1.2.400",
-   "notes": "Phase5 Downloads+Sync atomic: finalize preserves previous complete, removal awaits writer, all file variants cleaned, no DownloadManager credential fallback, sync apply rollback and vault-switch safety, poisoned record salvage",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.400/Streamora.apk",
-   "apkSize": 12704561,
-   "apkDigest": "sha256:01852b6e7cdac5cd42a47dc8c006853b8438b9a1fe765a2408791314f2b78327",
-   "publishedAt": "2027-01-01T17:36:42Z"
   }
  ]
 }
