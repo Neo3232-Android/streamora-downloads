@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.406",
+   "tag": "v1.2.406",
+   "title": "Streamora v1.2.406",
+   "notes": "Startup choreographer visible-only first seconds, run() settle, frame budget gate diagnostics",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.406/Streamora.apk",
+   "apkSize": 12720945,
+   "apkDigest": "sha256:940407e81f115753efc78b2dc052e2a53d450ae02004b022ccbb72eafd40f1da",
+   "publishedAt": "2027-01-02T10:51:58Z"
+  },
+  {
    "version": "1.2.405",
    "tag": "v1.2.405",
    "title": "Streamora v1.2.405",
@@ -89,16 +99,6 @@
    "apkSize": 12704561,
    "apkDigest": "sha256:27cd0b37e5eca64cafb2f0754b61591294c0d2269657912aa1430ba7524f1bd9",
    "publishedAt": "2027-01-01T15:50:21Z"
-  },
-  {
-   "version": "1.2.396",
-   "tag": "v1.2.396",
-   "title": "Streamora v1.2.396",
-   "notes": "Audit batch 1: See All dedupe keeps remakes, seed exclusion persisted/person/franchise, Featured pauses behind See All, title-key suffix-only",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.396/Streamora.apk",
-   "apkSize": 12704561,
-   "apkDigest": "sha256:892c4de46753fd2dbc36202488ae7e72b8fa32133b8797e90c2dc0cf405433ca",
-   "publishedAt": "2027-01-01T15:24:01Z"
   }
  ]
 }
