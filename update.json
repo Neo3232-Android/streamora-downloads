@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.409",
+   "tag": "v1.2.409",
+   "title": "Streamora v1.2.409",
+   "notes": "Trace v1.2.408 fix: Browse panel overdraw actually applied, Home entry spread, Featured panel once",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.409/Streamora.apk",
+   "apkSize": 12737329,
+   "apkDigest": "sha256:9c58e9bb1c6974e2cbb213beba797f2383109d3ed105302e9dcd6b45fe7ef8e7",
+   "publishedAt": "2027-01-02T13:39:59Z"
+  },
+  {
    "version": "1.2.408",
    "tag": "v1.2.408",
    "title": "Streamora v1.2.408",
@@ -89,16 +99,6 @@
    "apkSize": 12704561,
    "apkDigest": "sha256:01852b6e7cdac5cd42a47dc8c006853b8438b9a1fe765a2408791314f2b78327",
    "publishedAt": "2027-01-01T17:36:42Z"
-  },
-  {
-   "version": "1.2.399",
-   "tag": "v1.2.399",
-   "title": "Streamora v1.2.399",
-   "notes": "Watch Together: verified host invite, election convergence, buffering resume together, no seek loop, switch retry",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.399/Streamora.apk",
-   "apkSize": 12704561,
-   "apkDigest": "sha256:0e2efcd765b4a160aede98f5c5457e7fdaf00ed237acb93dd065ed125d8525e1",
-   "publishedAt": "2027-01-01T17:03:22Z"
   }
  ]
 }
