@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.407",
+   "tag": "v1.2.407",
+   "title": "Streamora v1.2.407",
+   "notes": "Exact-action stutter trace capture in Settings Diagnostics: start 10/20/30s, floating stop/share pill, local redacted worst-frame timeline",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.407/Streamora.apk",
+   "apkSize": 12737329,
+   "apkDigest": "sha256:28c964d2a973b0e37fbd909c4a0207a4ff93a3526936312eaa87afb074740da7",
+   "publishedAt": "2027-01-02T11:46:47Z"
+  },
+  {
    "version": "1.2.406",
    "tag": "v1.2.406",
    "title": "Streamora v1.2.406",
@@ -89,16 +99,6 @@
    "apkSize": 12704561,
    "apkDigest": "sha256:5f5992f44d87279d682f2a1a5472c2823d06d8d5157541766e7f444d0cc26856",
    "publishedAt": "2027-01-01T16:17:31Z"
-  },
-  {
-   "version": "1.2.397",
-   "tag": "v1.2.397",
-   "title": "Streamora v1.2.397",
-   "notes": "Batch2 cast safety candidate: bare Xtream credential guard (Chromecast/sync/backup), DLNA relay registry never cancels playing stream, cast starts at actual position and failed cast keeps paused title paused",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.397/Streamora.apk",
-   "apkSize": 12704561,
-   "apkDigest": "sha256:27cd0b37e5eca64cafb2f0754b61591294c0d2269657912aa1430ba7524f1bd9",
-   "publishedAt": "2027-01-01T15:50:21Z"
   }
  ]
 }
