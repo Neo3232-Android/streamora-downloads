@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.405",
+   "tag": "v1.2.405",
+   "title": "Streamora v1.2.405",
+   "notes": "Post-refresh herd flatten; catalog prompt bottom-right above nav",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.405/Streamora.apk",
+   "apkSize": 12720945,
+   "apkDigest": "sha256:1f3fa08fe0441b9bfc946556065882f071b06575a0ea611c400e3fc74f7a3fc0",
+   "publishedAt": "2027-01-02T10:15:15Z"
+  },
+  {
    "version": "1.2.404",
    "tag": "v1.2.404",
    "title": "Streamora v1.2.404",
@@ -89,16 +99,6 @@
    "apkSize": 12704561,
    "apkDigest": "sha256:892c4de46753fd2dbc36202488ae7e72b8fa32133b8797e90c2dc0cf405433ca",
    "publishedAt": "2027-01-01T15:24:01Z"
-  },
-  {
-   "version": "1.2.395",
-   "tag": "v1.2.395",
-   "title": "Streamora v1.2.395",
-   "notes": "Opaque See All Nebula, seed exclusion, dedupe fix",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.395/Streamora.apk",
-   "apkSize": 12704561,
-   "apkDigest": "sha256:5f539d11329e00e974e27ad9a92c4d3f128432bb47be2d7c81ab41d4e9a4a630",
-   "publishedAt": "2026-12-31T00:34:37Z"
   }
  ]
 }
