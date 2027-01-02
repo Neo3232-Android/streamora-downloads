@@ -1,6 +1,16 @@
 {
  "releases": [
   {
+   "version": "1.2.408",
+   "tag": "v1.2.408",
+   "title": "Streamora v1.2.408",
+   "notes": "Trace-proven Home entry/scroll overdraw fix",
+   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.408/Streamora.apk",
+   "apkSize": 12737329,
+   "apkDigest": "sha256:cb03bc8b206538624e403fa612ec93625d8ab4e61503acebbdb1b3485617e98c",
+   "publishedAt": "2027-01-02T13:10:29Z"
+  },
+  {
    "version": "1.2.407",
    "tag": "v1.2.407",
    "title": "Streamora v1.2.407",
@@ -89,16 +99,6 @@
    "apkSize": 12704561,
    "apkDigest": "sha256:0e2efcd765b4a160aede98f5c5457e7fdaf00ed237acb93dd065ed125d8525e1",
    "publishedAt": "2027-01-01T17:03:22Z"
-  },
-  {
-   "version": "1.2.398",
-   "tag": "v1.2.398",
-   "title": "Streamora v1.2.398",
-   "notes": "Phase 3 Performance Engine: one-door background lanes (sync/catalog/trailer/metadata), screen budgets (player near-zero, See All strict, Settings idle), jank learning multipliers, admitted/deferred/cancelled/bypassed diagnostics. Candidate - GT 6 verdict needed.",
-   "apkUrl": "https://github.com/Neo3232-Android/streamora-downloads/releases/download/v1.2.398/Streamora.apk",
-   "apkSize": 12704561,
-   "apkDigest": "sha256:5f5992f44d87279d682f2a1a5472c2823d06d8d5157541766e7f444d0cc26856",
-   "publishedAt": "2027-01-01T16:17:31Z"
   }
  ]
 }
